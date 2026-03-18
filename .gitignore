@@ -1,0 +1,33 @@
+# =========================
+# Python
+# =========================
+# Entornos virtuales (¡No queremos subir esto, pesa muchísimo!)
+venv/
+env/
+.venv/
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# =========================
+# Node.js (Por si quedó código de la prueba anterior)
+# =========================
+node_modules/
+package-lock.json
+
+# =========================
+# Variables de Entorno y Secretos
+# =========================
+# ¡Súper importante para que no se suba la contraseña de tu base de datos!
+.env
+*.env
+
+# =========================
+# Editores de código y Sistema Operativo
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
